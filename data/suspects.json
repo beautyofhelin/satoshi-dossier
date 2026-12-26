@@ -1,0 +1,461 @@
+[
+ {
+  "id": "finney",
+  "name": "Hal Finney",
+  "status": "unproven",
+  "tagline": "First to receive bitcoin from Satoshi",
+  "background": "American developer and cypherpunk (1956–2014). Worked at PGP, built Reusable Proofs of Work (RPOW) and was among the first people to run Bitcoin. He was diagnosed with ALS in 2009.",
+  "supporting": [
+   {
+    "text": "Received the first Bitcoin transaction, 10 BTC, on 12 January 2009.",
+    "source": {
+     "label": "COPA v Wright [2024] EWHC 1198 (Ch), National Archives",
+     "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198"
+    }
+   },
+   {
+    "text": "Had built a working proof-of-work token system before Bitcoin.",
+    "source": {
+     "label": "RPOW, Satoshi Nakamoto Institute",
+     "url": "https://nakamotoinstitute.org/finney/rpow/"
+    }
+   },
+   {
+    "text": "A writing-analysis firm hired by Forbes first rated him the best candidate it had tested.",
+    "source": {
+     "label": "Andy Greenberg, Forbes, 25 March 2014 (archived)",
+     "url": "https://web.archive.org/web/20140326104029/http://www.forbes.com/sites/andygreenberg/2014/03/25/satoshi-nakamotos-neighbor-the-bitcoin-ghostwriter-who-wasnt/"
+    }
+   }
+  ],
+  "contradicting": [
+   {
+    "text": "Race timing and photos place him running while Satoshi was sending e-mail on 18 April 2009.",
+    "source": {
+     "label": "Jameson Lopp, “Hal Finney Was Not Satoshi Nakamoto”, 2023",
+     "url": "https://blog.lopp.net/hal-finney-was-not-satoshi-nakamoto/"
+    }
+   },
+   {
+    "text": "The same firm later found that Satoshi’s e-mails to Finney matched the white paper more closely than Finney’s own writing did.",
+    "source": {
+     "label": "Andy Greenberg, Forbes, 25 March 2014 (archived)",
+     "url": "https://web.archive.org/web/20140326104029/http://www.forbes.com/sites/andygreenberg/2014/03/25/satoshi-nakamotos-neighbor-the-bitcoin-ghostwriter-who-wasnt/"
+    }
+   }
+  ],
+  "statements": [
+   {
+    "quote": "As for your suspicion that I either am or at least helped Satoshi, I’m flattered but I deny categorically these allegations.",
+    "context": "Reply to a Forbes reporter, 2014",
+    "source": {
+     "label": "Andy Greenberg, Forbes, 25 March 2014 (archived)",
+     "url": "https://web.archive.org/web/20140326104029/http://www.forbes.com/sites/andygreenberg/2014/03/25/satoshi-nakamotos-neighbor-the-bitcoin-ghostwriter-who-wasnt/"
+    }
+   },
+   {
+    "quote": "I think I was the first person besides Satoshi to run bitcoin.",
+    "context": "His own account, 2013",
+    "source": {
+     "label": "Hal Finney, “Bitcoin and me”, 19 March 2013",
+     "url": "https://bitcointalk.org/index.php?topic=155054.0"
+    }
+   }
+  ],
+  "compare": {
+   "timezone": "Lived in California (UTC−8). The quiet block would be 23:00–05:00 there, a normal night.",
+   "code": "Experienced developer. He told Forbes that Satoshi was “a master of the intricacies” of C++ in a way he associated with young programmers.",
+   "crypto": "Very strong: PGP work and RPOW.",
+   "language": "American writer. The stylometry result was mixed.",
+   "alibi": "The April 2009 race. His 2014 denial. A 2026 documentary argues he worked as a pair with Sassaman."
+  },
+  "sources": [
+   {
+    "label": "Hal Finney, “Bitcoin and me”, 19 March 2013",
+    "url": "https://bitcointalk.org/index.php?topic=155054.0"
+   },
+   {
+    "label": "Andy Greenberg, Forbes, 25 March 2014 (archived)",
+    "url": "https://web.archive.org/web/20140326104029/http://www.forbes.com/sites/andygreenberg/2014/03/25/satoshi-nakamotos-neighbor-the-bitcoin-ghostwriter-who-wasnt/"
+   },
+   {
+    "label": "Jameson Lopp, “Hal Finney Was Not Satoshi Nakamoto”, 2023",
+    "url": "https://blog.lopp.net/hal-finney-was-not-satoshi-nakamoto/"
+   }
+  ]
+ },
+ {
+  "id": "sassaman",
+  "name": "Len Sassaman",
+  "status": "unproven",
+  "tagline": "Privacy engineer in Belgium",
+  "background": "American cryptography researcher (1980–2011), maintainer of the Mixmaster anonymous remailer and a PhD candidate at COSIC, KU Leuven.",
+  "supporting": [
+   {
+    "text": "Deep remailer and anonymity background, a natural fit for a pseudonymous release. A writer weighing the theory also notes a fair timezone match and some British spelling.",
+    "source": {
+     "label": "Peter Miller, “Len Sassaman was not Satoshi Nakamoto”, April 2026",
+     "url": "https://medium.com/@tgof137/len-sassaman-was-not-satoshi-nakamoto-935f95695bd9"
+    }
+   },
+   {
+    "text": "The 2026 documentary “Finding Satoshi” argues that he and Hal Finney created Bitcoin together.",
+    "source": {
+     "label": "Decrypt, 22 April 2026",
+     "url": "https://decrypt.co/365075/finding-satoshi-makes-the-case-for-hal-finney-len-sassaman-as-bitcoin-co-creators"
+    }
+   }
+  ],
+  "contradicting": [
+   {
+    "text": "His widow, Meredith Patterson, says he used Macs, not Windows, and did not write C++.",
+    "source": {
+     "label": "Peter Miller, “Len Sassaman was not Satoshi Nakamoto”, April 2026",
+     "url": "https://medium.com/@tgof137/len-sassaman-was-not-satoshi-nakamoto-935f95695bd9"
+    }
+   },
+   {
+    "text": "He died on 3 July 2011. If the 2014 P2P Foundation post is genuine, he cannot be its author.",
+    "source": {
+     "label": "Peter Miller, “Len Sassaman was not Satoshi Nakamoto”, April 2026",
+     "url": "https://medium.com/@tgof137/len-sassaman-was-not-satoshi-nakamoto-935f95695bd9"
+    }
+   }
+  ],
+  "statements": [
+   {
+    "quote": "but to the best of my knowledge, Len was not Satoshi.",
+    "context": "Meredith L. Patterson, his widow, on X",
+    "source": {
+     "label": "Meredith L. Patterson on X",
+     "url": "https://x.com/maradydd/status/1364325186372304904"
+    }
+   }
+  ],
+  "compare": {
+   "timezone": "Living in Belgium (UTC+1) the quiet block is 08:00–14:00: it would need a night-owl routine.",
+   "code": "Weak on the record: a Mac user who did not write C++, according to his widow.",
+   "crypto": "Strong: remailers and academic security research.",
+   "language": "American, with some British spellings noted by supporters of the theory.",
+   "alibi": "His widow’s account of his tools. Critics also note his negative public comments about Bitcoin."
+  },
+  "sources": [
+   {
+    "label": "Peter Miller, “Len Sassaman was not Satoshi Nakamoto”, April 2026",
+    "url": "https://medium.com/@tgof137/len-sassaman-was-not-satoshi-nakamoto-935f95695bd9"
+   },
+   {
+    "label": "Len Sassaman, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Len_Sassaman"
+   }
+  ]
+ },
+ {
+  "id": "szabo",
+  "name": "Nick Szabo",
+  "status": "unproven",
+  "tagline": "Designer of bit gold",
+  "background": "American computer scientist and legal scholar who proposed “bit gold”, a proof-of-work money design, years before Bitcoin.",
+  "supporting": [
+   {
+    "text": "Bit gold anticipates several parts of Bitcoin’s design.",
+    "source": {
+     "label": "Nick Szabo, “Bit gold”",
+     "url": "https://unenumerated.blogspot.com/2005/12/bit-gold.html"
+    }
+   },
+   {
+    "text": "A 2014 Aston University study found his writing closest to the white paper among the names tested.",
+    "source": {
+     "label": "Aston University, April 2014 (archived)",
+     "url": "https://web.archive.org/web/20160220020116/http://www.aston.ac.uk/news/releases/2014/april/researchers-uncover-likely-author-of-original-bitcoin-paper"
+    }
+   }
+  ],
+  "contradicting": [
+   {
+    "text": "He has denied it repeatedly.",
+    "source": {
+     "label": "Satoshi Nakamoto, Wikipedia (quotes his 2014 e-mail)",
+     "url": "https://en.wikipedia.org/wiki/Satoshi_Nakamoto"
+    }
+   },
+   {
+    "text": "Bit gold is not cited in the white paper, which does cite b-money and Hashcash. Supporters and sceptics read this in opposite ways.",
+    "source": {
+     "label": "Bitcoin white paper",
+     "url": "https://bitcoin.org/bitcoin.pdf"
+    }
+   }
+  ],
+  "statements": [
+   {
+    "quote": "I'm afraid you got it wrong doxing me as Satoshi, but I'm used to it.",
+    "context": "E-mail to author Dominic Frisby, July 2014, as quoted by Wikipedia",
+    "source": {
+     "label": "Satoshi Nakamoto, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Satoshi_Nakamoto"
+    }
+   },
+   {
+    "quote": "Myself, Wei Dai, and Hal Finney were the only people I know of who liked the idea",
+    "context": "On who was working on this before Bitcoin, 2011",
+    "source": {
+     "label": "Nick Szabo, “Bitcoin, what took ye so long?”, May 2011",
+     "url": "https://unenumerated.blogspot.com/2011/05/bitcoin-what-took-ye-so-long.html"
+    }
+   }
+  ],
+  "compare": {
+   "timezone": "US-based. We found no solid public record of his daily hours in 2008–2010.",
+   "code": "We found no public Windows C++ project to compare with.",
+   "crypto": "Very strong on digital money design.",
+   "language": "Ranked closest by the Aston study. American writer.",
+   "alibi": "Repeated denials. No hard alibi either way."
+  },
+  "sources": [
+   {
+    "label": "Nick Szabo, “Bitcoin, what took ye so long?”, May 2011",
+    "url": "https://unenumerated.blogspot.com/2011/05/bitcoin-what-took-ye-so-long.html"
+   }
+  ]
+ },
+ {
+  "id": "back",
+  "name": "Adam Back",
+  "status": "unproven",
+  "tagline": "Inventor of Hashcash",
+  "background": "British cryptographer (born 1970) with a computer science PhD from Exeter. Inventor of Hashcash, co-founder and CEO of Blockstream.",
+  "supporting": [
+   {
+    "text": "Hashcash is the proof-of-work design cited in the white paper.",
+    "source": {
+     "label": "Bitcoin white paper",
+     "url": "https://bitcoin.org/bitcoin.pdf"
+    }
+   },
+   {
+    "text": "In April 2026 the New York Times argued from writing habits and old mailing-list posts that he is Satoshi.",
+    "source": {
+     "label": "John Carreyrou and Dylan Freedman, New York Times, 8 April 2026 (syndicated copy)",
+     "url": "https://triblive.com/news/world/my-quest-to-solve-bitcoins-great-mystery/"
+    }
+   }
+  ],
+  "contradicting": [
+   {
+    "text": "He produced e-mails showing Satoshi writing to him on 20 August 2008 to check a citation. They were accepted as part of the court record.",
+    "source": {
+     "label": "COPA v Wright [2024] EWHC 1198 (Ch), National Archives",
+     "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198"
+    }
+   },
+   {
+    "text": "The New York Times notes he did not provide the metadata of those e-mails when asked.",
+    "source": {
+     "label": "John Carreyrou and Dylan Freedman, New York Times, 8 April 2026 (syndicated copy)",
+     "url": "https://triblive.com/news/world/my-quest-to-solve-bitcoins-great-mystery/"
+    }
+   }
+  ],
+  "statements": [
+   {
+    "quote": "i'm not satoshi, but I was early in laser focus on the positive societal implications of cryptography",
+    "context": "Post on X, 8 April 2026",
+    "source": {
+     "label": "New York Post report quoting his post",
+     "url": "https://nypost.com/2026/04/08/business/nyt-reporter-says-adam-back-is-bitcoin-founders-but-he-denies-it/"
+    }
+   }
+  ],
+  "compare": {
+   "timezone": "A European base puts the quiet block in the morning to early afternoon: it would need a night-owl routine.",
+   "code": "Wrote cryptographic software for years. A match with the Windows style of 0.1.0 is not established.",
+   "crypto": "Very strong: Hashcash is in the white paper.",
+   "language": "British. Fits the British spellings; the American ones need explaining.",
+   "alibi": "The August 2008 e-mail exchange, and his denials."
+  },
+  "sources": [
+   {
+    "label": "John Carreyrou and Dylan Freedman, New York Times, 8 April 2026 (syndicated copy)",
+    "url": "https://triblive.com/news/world/my-quest-to-solve-bitcoins-great-mystery/"
+   },
+   {
+    "label": "COPA v Wright [2024] EWHC 1198 (Ch), National Archives",
+    "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198"
+   }
+  ]
+ },
+ {
+  "id": "dai",
+  "name": "Wei Dai",
+  "status": "unproven",
+  "tagline": "Author of b-money",
+  "background": "Computer engineer who published the b-money proposal in 1998 and wrote the Crypto++ library.",
+  "supporting": [
+   {
+    "text": "b-money is reference number one in the white paper.",
+    "source": {
+     "label": "b-money",
+     "url": "https://www.weidai.com/bmoney.txt"
+    }
+   },
+   {
+    "text": "Maintains a long-standing C++ cryptography library, Crypto++.",
+    "source": {
+     "label": "Crypto++ source",
+     "url": "https://github.com/weidai11/cryptopp"
+    }
+   }
+  ],
+  "contradicting": [
+   {
+    "text": "Satoshi wrote to him asking for the publication year of b-money, after being pointed there by Adam Back.",
+    "source": {
+     "label": "Satoshi and Wei Dai e-mails, published by Gwern Branwen",
+     "url": "https://gwern.net/doc/bitcoin/2008-nakamoto"
+    }
+   },
+   {
+    "text": "He says he did not reply to Satoshi’s request for comments on the draft.",
+    "source": {
+     "label": "Summary of his LessWrong comments, Bitcoin Institute",
+     "url": "https://bitcoin-institute.pages.dev/entries/aftermath/2014-03-15-wei-dai-retrospective-on-satoshi/"
+    }
+   }
+  ],
+  "statements": [
+   {
+    "quote": "didn’t even read my article before reinventing the idea himself",
+    "context": "Wei Dai on Satoshi, 2011, as quoted by Bitcoin Institute",
+    "source": {
+     "label": "Bitcoin Institute summary with link to LessWrong",
+     "url": "https://bitcoin-institute.pages.dev/entries/aftermath/2014-03-15-wei-dai-retrospective-on-satoshi/"
+    }
+   }
+  ],
+  "compare": {
+   "timezone": "No reliable public record of his location and hours for 2008–2010.",
+   "code": "Strong C++ record through Crypto++. We found no published line-by-line comparison with Bitcoin 0.1.0.",
+   "crypto": "Very strong.",
+   "language": "No published comparison we would rely on beyond the Aston list.",
+   "alibi": "Satoshi’s own e-mail treats him as a stranger to be cited."
+  },
+  "sources": [
+   {
+    "label": "Satoshi and Wei Dai e-mails, published by Gwern Branwen",
+    "url": "https://gwern.net/doc/bitcoin/2008-nakamoto"
+   }
+  ]
+ },
+ {
+  "id": "todd",
+  "name": "Peter Todd",
+  "status": "unproven",
+  "tagline": "Named by an HBO film",
+  "background": "Canadian developer who became a long-time Bitcoin contributor. The 2024 film “Money Electric” suggested he was Satoshi.",
+  "supporting": [
+   {
+    "text": "In December 2010 he replied directly under a Satoshi post, adding a technical detail. The film reads this as Satoshi finishing his own thought from the wrong account.",
+    "source": {
+     "label": "Bitcointalk, “Fees in BitDNS confusion”",
+     "url": "https://bitcointalk.org/index.php?topic=2181.0"
+    }
+   }
+  ],
+  "contradicting": [
+   {
+    "text": "He was a fine-arts student when Bitcoin was designed, and critics found timeline errors in the film’s case.",
+    "source": {
+     "label": "Cointelegraph, October 2024",
+     "url": "https://cointelegraph.com/news/hbo-documentary-peter-todd-satoshi-nakamoto"
+    }
+   },
+   {
+    "text": "He has categorically denied it.",
+    "source": {
+     "label": "Wired, 2024",
+     "url": "https://www.wired.com/story/peter-todd-was-unmasked-as-bitcoin-creator-satoshi-nakamoto-now-hes-in-hiding/"
+    }
+   }
+  ],
+  "statements": [
+   {
+    "quote": "For the record, I am not Satoshi",
+    "context": "To Wired after the film aired",
+    "source": {
+     "label": "Wired",
+     "url": "https://www.wired.com/story/peter-todd-was-unmasked-as-bitcoin-creator-satoshi-nakamoto-now-hes-in-hiding/"
+    }
+   }
+  ],
+  "compare": {
+   "timezone": "If he was in Toronto (UTC−5), the quiet block is 02:00–08:00, a normal night.",
+   "code": "A capable developer later. No public record ties him to the 0.1.0 code.",
+   "crypto": "Interested early; his Bitcoin work came later.",
+   "language": "Canadian English mixes British and American spelling.",
+   "alibi": "Student at the time, and his denials."
+  },
+  "sources": [
+   {
+    "label": "Cointelegraph, October 2024",
+    "url": "https://cointelegraph.com/news/hbo-documentary-peter-todd-satoshi-nakamoto"
+   }
+  ]
+ },
+ {
+  "id": "wright",
+  "name": "Craig Wright",
+  "status": "debunked",
+  "tagline": "Claimed it himself; a court ruled he is not",
+  "background": "Australian who publicly claimed to be Satoshi. In 2024 the High Court of England and Wales ruled that he is not.",
+  "supporting": [
+   {
+    "text": "No supporting evidence survived the trial.",
+    "source": {
+     "label": "COPA v Wright [2024] EWHC 1198 (Ch), National Archives",
+     "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198"
+    }
+   }
+  ],
+  "contradicting": [
+   {
+    "text": "The court declared that he is not the author of the white paper, not the person behind the name Satoshi Nakamoto, not the creator of the Bitcoin system and not the author of its first software.",
+    "source": {
+     "label": "COPA v Wright [2024] EWHC 1198 (Ch), National Archives",
+     "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198"
+    }
+   },
+   {
+    "text": "The court found that documents he relied on were forged.",
+    "source": {
+     "label": "COPA v Wright [2024] EWHC 1198 (Ch), National Archives",
+     "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198"
+    }
+   }
+  ],
+  "statements": [
+   {
+    "quote": "Dr Wright is not the person who adopted or operated under the pseudonym Satoshi Nakamoto in the period between 2008 and 2011.",
+    "context": "Mr Justice Mellor, judgment of 20 May 2024",
+    "source": {
+     "label": "COPA v Wright [2024] EWHC 1198 (Ch), National Archives",
+     "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198"
+    }
+   }
+  ],
+  "compare": {
+   "timezone": "Australia (UTC+10) puts the quiet block at 17:00–23:00.",
+   "code": "The court heard developers question his C++ ability.",
+   "crypto": "His claims were rejected.",
+   "language": "Not relevant after the ruling.",
+   "alibi": "Ruled out in court."
+  },
+  "sources": [
+   {
+    "label": "COPA v Wright [2024] EWHC 1198 (Ch), National Archives",
+    "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198"
+   }
+  ]
+ }
+]

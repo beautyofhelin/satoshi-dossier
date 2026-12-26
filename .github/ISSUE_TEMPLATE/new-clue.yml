@@ -1,0 +1,53 @@
+name: New clue
+description: Add a sourced piece of evidence to the board
+title: "Clue: "
+labels: ["new clue"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping. Every clue needs a primary source that anyone can open.
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      description: timezone, language, code, patoshi or timeline
+    validations:
+      required: false
+  - type: input
+    id: suspect
+    attributes:
+      label: Name it concerns
+      description: Leave empty if it concerns no one in particular
+    validations:
+      required: false
+  - type: textarea
+    id: summary
+    attributes:
+      label: What is the clue?
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: Exact quote or code
+      description: Copy it character for character
+    validations:
+      required: false
+  - type: input
+    id: supports
+    attributes:
+      label: What it supports
+    validations:
+      required: false
+  - type: input
+    id: contradicts
+    attributes:
+      label: What it does not prove
+    validations:
+      required: false
+  - type: input
+    id: source
+    attributes:
+      label: Primary source link (https)
+    validations:
+      required: true

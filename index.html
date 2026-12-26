@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Satoshi Dossier: an open evidence board</title>
+<meta name="description" content="The public record around Satoshi Nakamoto, 2008–2011: real timestamps, sourced clues and seven names, side by side. No verdict. Add your own evidence.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Satoshi Dossier: an open evidence board">
+<meta property="og:description" content="Real timestamps, sourced clues and seven names, side by side. No verdict.">
+<meta property="og:url" content="https://beautyofhelin.github.io/satoshi-dossier/">
+<meta property="og:image" content="https://beautyofhelin.github.io/satoshi-dossier/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#clock">Skip to the evidence</a>
+<header class="masthead">
+  <div class="wrap">
+    <nav aria-label="Sections">
+      <a href="#clock">Clock</a><a href="#clues">Clues</a><a href="#names">Names</a><a href="#timeline">Timeline</a><a href="#submit">Add evidence</a>
+      <a class="repo" href="https://github.com/beautyofhelin/satoshi-dossier">GitHub</a>
+    </nav>
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Open case file · 2008–2011</p>
+        <h1>Satoshi Dossier</h1>
+        <p class="lede">Who wrote Bitcoin? Nobody has proved it. This board puts the public record on one table, with a source on every card, so you can test the theories yourself.</p>
+      </div>
+      <p class="stamp" aria-label="Verdict: unproven"><span>Verdict</span>Unproven</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Public messages timed</dt><dd id="fact-messages">–</dd></div>
+      <div><dt>Sourced clues</dt><dd id="fact-clues">–</dd></div>
+      <div><dt>Names on file</dt><dd id="fact-names">–</dd></div>
+      <div><dt>Identities proven</dt><dd>0</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main>
+<section id="clock" class="clock">
+  <div class="wrap">
+    <p class="eyebrow">Exhibit A</p>
+    <h2>When was Satoshi awake?</h2>
+    <p class="intro">Each bar counts the messages sent in that hour. Turn the clock to another timezone and see whether the quiet hours look like a night’s sleep.</p>
+
+    <div class="controls">
+      <div class="slider">
+        <label for="offset">Clock set to <strong id="offset-label">UTC−5</strong></label>
+        <input id="offset" type="range" min="-8" max="2" step="1" value="-5">
+        <div class="ticks" aria-hidden="true"><span>UTC−8</span><span>UTC</span><span>UTC+2</span></div>
+      </div>
+      <div class="chips" id="presets" role="group" aria-label="Timezone presets"></div>
+      <div class="row">
+        <div class="chips" id="periods" role="group" aria-label="Years"></div>
+        <label class="check"><input type="checkbox" id="dst" disabled> Follow summer time <span id="dst-hint">(pick a preset)</span></label>
+      </div>
+    </div>
+
+    <p class="readout" id="readout" aria-live="polite"></p>
+    <div class="bars" id="bars" role="group" aria-label="Messages per local hour. Choose a bar to read samples."></div>
+    <p class="axis-note"><span class="key"></span> quietest six hours in the current view</p>
+
+    <div class="clock-grid">
+      <div>
+        <h3>By weekday</h3>
+        <div class="week" id="week" role="img" aria-label="Messages by weekday and hour"></div>
+      </div>
+      <div>
+        <h3>The same quiet block on other clocks</h3>
+        <ul class="zones" id="zones"></ul>
+      </div>
+    </div>
+
+    <div class="samples" id="samples" aria-live="polite"></div>
+
+    <details class="method">
+      <summary>What is counted, and what is not</summary>
+      <p id="method-text"></p>
+      <p>Private e-mails released by their recipients and code commits are not in this count. A posting time shows when someone pressed send, not where they lived or when they slept.</p>
+      <h4>Spelling tally from the same messages</h4>
+      <div class="tally" id="tally"></div>
+    </details>
+  </div>
+</section>
+
+<section id="clues">
+  <div class="wrap">
+    <p class="eyebrow">Exhibit B</p>
+    <h2>The clue board</h2>
+    <p class="intro">Every card shows the exact words or code, where they come from, and what they do and do not show.</p>
+    <div class="filters">
+      <div class="chips" id="categories" role="group" aria-label="Category"></div>
+      <div class="row">
+        <label class="field grow"><span>Search</span><input id="search" type="search" placeholder="colour, 2009, Finney…"></label>
+        <label class="field"><span>Name</span><select id="clue-suspect"></select></label>
+      </div>
+      <p class="count" id="clue-count" aria-live="polite"></p>
+    </div>
+    <div class="cards" id="clue-list"></div>
+  </div>
+</section>
+
+<section id="names" class="names">
+  <div class="wrap">
+    <p class="eyebrow">Exhibit C</p>
+    <h2>Seven names</h2>
+    <p class="intro">Public candidates, not accusations. Six are unproven. One was ruled out in court. Please leave these people and their families alone.</p>
+    <div class="suspects" id="suspect-list"></div>
+    <article class="dossier" id="dossier" tabindex="-1" hidden></article>
+
+    <div class="compare">
+      <h3>Compare two side by side</h3>
+      <div class="row">
+        <label class="field grow"><span>First name</span><select id="cmp-a"></select></label>
+        <label class="field grow"><span>Second name</span><select id="cmp-b"></select></label>
+      </div>
+      <div id="cmp-out" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <p class="eyebrow">Exhibit D</p>
+    <h2>Timeline</h2>
+    <p class="intro">From the first e-mail to the latest claims.</p>
+    <div class="filters">
+      <div class="chips" id="eras" role="group" aria-label="Period"></div>
+      <div class="chips" id="types" role="group" aria-label="Kind of event"></div>
+      <p class="count" id="time-count" aria-live="polite"></p>
+    </div>
+    <ol class="events" id="event-list"></ol>
+  </div>
+</section>
+
+<section id="submit" class="submit">
+  <div class="wrap">
+    <p class="eyebrow">Your turn</p>
+    <h2>Submit a clue or challenge one</h2>
+    <p class="intro">Fill this in and send it as a GitHub issue, or copy the JSON into a pull request. No source, no card.</p>
+    <div class="builder">
+      <form id="builder" novalidate>
+        <label class="field"><span>I want to</span><select name="type"><option value="new">Add a new clue</option><option value="challenge">Challenge a clue</option></select></label>
+        <label class="field" data-only="challenge" hidden><span>Clue being challenged</span><select name="clue"></select></label>
+        <div class="row" data-only="new">
+          <label class="field grow"><span>Category</span><select name="category"></select></label>
+          <label class="field grow"><span>Name it concerns</span><select name="suspect"></select></label>
+        </div>
+        <label class="field"><span>Title</span><input name="title" maxlength="90" autocomplete="off"></label>
+        <label class="field"><span>Summary or rebuttal</span><textarea name="summary" rows="3" maxlength="600"></textarea></label>
+        <label class="field"><span>Exact quote or code (optional for challenges)</span><textarea name="quote" rows="2" maxlength="600"></textarea></label>
+        <label class="field" data-only="new"><span>What it supports</span><input name="supports" maxlength="240"></label>
+        <label class="field" data-only="new"><span>What it does not prove</span><input name="contradicts" maxlength="240"></label>
+        <label class="field"><span>Primary source link</span><input name="url" type="url" placeholder="https://" inputmode="url"></label>
+      </form>
+      <div class="preview">
+        <h3>Preview</h3>
+        <div id="preview"></div>
+        <ul class="problems" id="problems" aria-live="polite"></ul>
+        <div class="actions">
+          <a class="button primary" id="open-issue" target="_blank" rel="noopener" aria-disabled="true">Open GitHub issue</a>
+          <button class="button" id="copy-json" type="button" disabled>Copy JSON for pull request</button>
+        </div>
+        <p class="copied" id="copied" aria-live="polite"></p>
+        <pre id="json-out" hidden tabindex="0"></pre>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>An independent research project. It does not claim to know who Satoshi Nakamoto is.</p>
+    <p>Message data: <a href="https://satoshi.nakamotoinstitute.org/">Satoshi Nakamoto Institute</a>. Code: MIT. Fonts: Inter and IBM Plex Mono (OFL).</p>
+  </div>
+</footer>
+<noscript><p class="noscript">This board needs JavaScript. The data is readable in the <a href="https://github.com/beautyofhelin/satoshi-dossier/tree/main/data">data folder</a>.</p></noscript>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

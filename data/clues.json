@@ -1,0 +1,394 @@
+[
+ {
+  "id": "quiet-hours",
+  "category": "timezone",
+  "title": "Almost nothing was sent between 07:00 and 13:00 UTC",
+  "date": "2008–2010",
+  "summary": "We counted the hour of every public e-mail and forum post. One six-hour block holds 4 of 581 messages. Move the clock above to see what that block looks like where you live.",
+  "quoteKind": "data",
+  "quote": "4 of 581 public messages were sent from 07:00 to 12:59 UTC.",
+  "source": {
+   "label": "Satoshi Nakamoto Institute, open data set (commit 3a32a35)",
+   "url": "https://github.com/NakamotoInstitute/nakamotoinstitute.org/tree/3a32a35c1b56bc6792ad4d4099b331a4ad56bf39/server/data"
+  },
+  "supports": "A routine that fits a night’s sleep in the Americas: 02:00–08:00 at UTC−5, or 23:00–05:00 at UTC−8.",
+  "contradicts": "A normal day-time schedule in Europe, where the same block is the morning. A night owl or a deliberate schedule could still produce it.",
+  "suspects": {
+   "supports": [],
+   "against": []
+  }
+ },
+ {
+  "id": "p2p-profile",
+  "category": "timezone",
+  "title": "The profile said Japan",
+  "date": "2014",
+  "summary": "The P2P Foundation profile used to announce Bitcoin listed a 38-year-old man in Japan. Profile fields are typed in by the owner and are not checked.",
+  "quoteKind": "quote",
+  "quote": "38, Male Japan",
+  "source": {
+   "label": "P2P Foundation profile page, archived March 2014",
+   "url": "https://web.archive.org/web/20140306/http://p2pfoundation.ning.com/profile/SatoshiNakamoto"
+  },
+  "supports": "Only that the account wanted to present itself as based in Japan.",
+  "contradicts": "At UTC+9 the quiet block is 16:00–22:00, which is an unusual time to sleep.",
+  "suspects": {
+   "supports": [],
+   "against": []
+  }
+ },
+ {
+  "id": "pdf-clock",
+  "category": "timezone",
+  "title": "The white paper file carries a UTC−6 clock stamp",
+  "date": "2009-03-24",
+  "summary": "The version served by bitcoin.org today was created with OpenOffice 2.4. Its metadata records the creating computer’s clock offset.",
+  "quoteKind": "code",
+  "quote": "CreationDate: D:20090324113315-06'00'",
+  "source": {
+   "label": "bitcoin.org/bitcoin.pdf (read with pdfinfo -rawdates)",
+   "url": "https://bitcoin.org/bitcoin.pdf"
+  },
+  "supports": "A computer set to North American time when the file was exported.",
+  "contradicts": "Nothing on its own: a clock setting is easy to change, and it does not say where the person was.",
+  "suspects": {
+   "supports": [],
+   "against": []
+  }
+ },
+ {
+  "id": "bloody-hard",
+  "category": "language",
+  "title": "“Bloody hard” and “a wet blanket”",
+  "date": "2010-07-05",
+  "summary": "Two informal phrases common in British and Commonwealth English, in one post about writing a plain-language description of Bitcoin.",
+  "quoteKind": "quote",
+  "quote": "Sorry to be a wet blanket.  Writing a description for this thing for general audiences is bloody hard.  There's nothing to relate it to.",
+  "source": {
+   "label": "Bitcointalk, 5 July 2010",
+   "url": "https://bitcointalk.org/index.php?topic=234.msg1976#msg1976"
+  },
+  "supports": "A writer who learned or absorbed British or Commonwealth English.",
+  "contradicts": "A purely American voice. Phrases are also easy to borrow on purpose.",
+  "suspects": {
+   "supports": [],
+   "against": []
+  }
+ },
+ {
+  "id": "british-spelling",
+  "category": "language",
+  "title": "Colour, grey, favour, neighbour, cheques",
+  "date": "2008–2010",
+  "summary": "British spellings turn up again and again in Satoshi’s own words (quoted text removed before counting).",
+  "quoteKind": "quote",
+  "quote": "boring grey in colour",
+  "source": {
+   "label": "Bitcointalk, 27 August 2010",
+   "url": "https://bitcointalk.org/index.php?topic=583.msg11405#msg11405"
+  },
+  "supports": "British or Commonwealth schooling, or a deliberate habit.",
+  "contradicts": "Steady American spelling. See the next card: it is not clean either.",
+  "suspects": {
+   "supports": [],
+   "against": []
+  }
+ },
+ {
+  "id": "american-spelling",
+  "category": "language",
+  "title": "…but “optimize” and “realize” are there too",
+  "date": "2008–2010",
+  "summary": "The same writer also used American forms: “color”, “optimize” and “realize” appear in public messages. The tally under the clock lists every hit.",
+  "quoteKind": "quote",
+  "quote": "If they really want to optimize, and it's a large download, they could cancel the download in the middle",
+  "source": {
+   "label": "Cryptography mailing list, 15 November 2008",
+   "url": "https://www.metzdowd.com/pipermail/cryptography/2008-November/014860.html"
+  },
+  "supports": "Mixed exposure to both styles.",
+  "contradicts": "Any argument that rests on spelling alone.",
+  "suspects": {
+   "supports": [],
+   "against": []
+  }
+ },
+ {
+  "id": "double-space",
+  "category": "language",
+  "title": "Two spaces after a full stop",
+  "date": "2008–2010",
+  "summary": "Of the sentence breaks we could measure in the public messages, 1,463 use two spaces and 47 use one.",
+  "quoteKind": "data",
+  "quote": "1,463 double-spaced sentence breaks against 47 single-spaced ones.",
+  "source": {
+   "label": "Satoshi Nakamoto Institute, open data set (commit 3a32a35)",
+   "url": "https://github.com/NakamotoInstitute/nakamotoinstitute.org/tree/3a32a35c1b56bc6792ad4d4099b331a4ad56bf39/server/data"
+  },
+  "supports": "A habit often learned from typewriter-style typing rules.",
+  "contradicts": "Little. The habit was common among programmers and writers of several generations.",
+  "suspects": {
+   "supports": [],
+   "against": []
+  }
+ },
+ {
+  "id": "hyphens",
+  "category": "language",
+  "title": "A reporter’s hyphen test points at Adam Back",
+  "date": "2026-04-08",
+  "summary": "The New York Times compared small writing habits and argued that Satoshi and Back slipped on hyphens in the same way. Back rejects the conclusion.",
+  "quoteKind": "quote",
+  "quote": "Both also seemed pathologically incapable of using hyphens correctly.",
+  "source": {
+   "label": "John Carreyrou and Dylan Freedman, New York Times, 8 April 2026 (syndicated copy)",
+   "url": "https://triblive.com/news/world/my-quest-to-solve-bitcoins-great-mystery/"
+  },
+  "supports": "The case that Back’s habits resemble Satoshi’s.",
+  "contradicts": "It is a journalist’s comparison, not proof. Back says frequent posting on e-cash topics creates confirmation bias.",
+  "suspects": {
+   "supports": [
+    "back"
+   ],
+   "against": []
+  }
+ },
+ {
+  "id": "aston",
+  "category": "language",
+  "title": "Aston University students picked Nick Szabo",
+  "date": "2014-04-16",
+  "summary": "Forty students led by Dr Jack Grieve compared the white paper with writing by eleven other names and found Szabo the closest. Back, Todd and Sassaman were not on their list.",
+  "quoteKind": "quote",
+  "quote": "The number of linguistic similarities between Szabo’s writing and the Bitcoin paper is uncanny",
+  "source": {
+   "label": "Aston University news release, April 2014 (archived)",
+   "url": "https://web.archive.org/web/20160220020116/http://www.aston.ac.uk/news/releases/2014/april/researchers-uncover-likely-author-of-original-bitcoin-paper"
+  },
+  "supports": "Szabo as an author of the white paper.",
+  "contradicts": "Only the paper was tested, against a limited list of people.",
+  "suspects": {
+   "supports": [
+    "szabo"
+   ],
+   "against": []
+  }
+ },
+ {
+  "id": "headline",
+  "category": "code",
+  "title": "A British headline is baked into the first block",
+  "date": "2009-01-03",
+  "summary": "The genesis block text is a front-page headline from The Times of London. It is written into the source.",
+  "quoteKind": "code",
+  "quote": "char* pszTimestamp = \"The Times 03/Jan/2009 Chancellor on brink of second bailout for banks\";",
+  "source": {
+   "label": "Bitcoin 0.1.0 source, main.cpp line 1456 (archive hosted by the Nakamoto Institute)",
+   "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-0.1.0.rar"
+  },
+  "supports": "A writer who saw that headline and chose it as a date stamp, perhaps with an eye on UK news.",
+  "contradicts": "Nothing about location: the story was also online for anyone to read.",
+  "suspects": {
+   "supports": [],
+   "against": []
+  }
+ },
+ {
+  "id": "hungarian",
+  "category": "code",
+  "title": "Hungarian notation everywhere",
+  "date": "2009-01-08",
+  "summary": "Variable names carry type prefixes: f for flags, n for numbers, vch for byte vectors. The style is strongly associated with Windows programming.",
+  "quoteKind": "code",
+  "quote": "int fGenerateBitcoins;\nunsigned int nTime;",
+  "source": {
+   "label": "Bitcoin 0.1.0 source, main.cpp line 49 and main.h line 812 (archive hosted by the Nakamoto Institute)",
+   "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-0.1.0.rar"
+  },
+  "supports": "A programmer at home in Windows-style C++.",
+  "contradicts": "Unix-first habits. It does not single out any one person.",
+  "suspects": {
+   "supports": [],
+   "against": []
+  }
+ },
+ {
+  "id": "windows-first",
+  "category": "code",
+  "title": "Built for Windows first",
+  "date": "2009-01-08",
+  "summary": "The first release ran on Windows only, with a wxWidgets interface and builds for two Windows compilers.",
+  "quoteKind": "quote",
+  "quote": "MinGW GCC (v3.4.5)\nMicrosoft Visual C++ 6.0 SP6",
+  "source": {
+   "label": "Bitcoin 0.1.0 source, src/readme.txt, “Compilers Supported” (archive hosted by the Nakamoto Institute)",
+   "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-0.1.0.rar"
+  },
+  "supports": "Someone who developed on Windows.",
+  "contradicts": "Candidates known to work only on Macs or Unix, unless they kept a second machine.",
+  "suspects": {
+   "supports": [],
+   "against": [
+    "sassaman"
+   ]
+  }
+ },
+ {
+  "id": "grey-comment",
+  "category": "code",
+  "title": "A British spelling inside a code comment",
+  "date": "2009-01-08",
+  "summary": "The wxWidgets library itself uses “Colour”, so those calls prove nothing. This comment is in the programmer’s own words.",
+  "quoteKind": "code",
+  "quote": "// Grey out message if bitcoin address",
+  "source": {
+   "label": "Bitcoin 0.1.0 source, ui.cpp line 1295 (archive hosted by the Nakamoto Institute)",
+   "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-0.1.0.rar"
+  },
+  "supports": "The British spelling seen in later posts was already there at launch.",
+  "contradicts": "Nothing on its own: one comment is a very small sample.",
+  "suspects": {
+   "supports": [],
+   "against": []
+  }
+ },
+ {
+  "id": "patoshi-nonce",
+  "category": "patoshi",
+  "title": "One miner’s blocks form a pattern",
+  "date": "2013-04-17",
+  "summary": "Sergio Demián Lerner tracked the extraNonce counter in early blocks and found one dominant miner whose coins mostly never moved. That miner is widely taken to be Satoshi.",
+  "quoteKind": "quote",
+  "quote": "I estimate at eyesight that Satoshi fortune is around 1M Bitcoins",
+  "source": {
+   "label": "Sergio Demián Lerner, Bitslog, April 2013",
+   "url": "https://bitslog.com/2013/04/17/the-well-deserved-fortune-of-satoshi-nakamoto/"
+  },
+  "supports": "A single early miner running from the very first blocks.",
+  "contradicts": "It is a statistical attribution. It does not identify a person.",
+  "suspects": {
+   "supports": [],
+   "against": []
+  }
+ },
+ {
+  "id": "patoshi-lsb",
+  "category": "patoshi",
+  "title": "A second fingerprint in the last byte",
+  "date": "2013-09-03",
+  "summary": "Lerner later found that the lowest byte of the nonce in the same blocks only used certain values, a sign of custom mining software.",
+  "quoteKind": "quote",
+  "quote": "This is neither an uniform distribution",
+  "source": {
+   "label": "Sergio Demián Lerner, Bitslog, September 2013",
+   "url": "https://bitslog.com/2013/09/03/new-mystery-about-satoshi/"
+  },
+  "supports": "Mining software that differed from the public release.",
+  "contradicts": "The idea that Satoshi mined like every other early user.",
+  "suspects": {
+   "supports": [],
+   "against": []
+  }
+ },
+ {
+  "id": "patoshi-machine",
+  "category": "patoshi",
+  "title": "Probably one capable computer, not a farm",
+  "date": "2020-08-22",
+  "summary": "Lerner’s 2020 study of how the nonce space was searched leans toward a single machine, while leaving other readings open.",
+  "quoteKind": "quote",
+  "quote": "The first two interpretations fit better with the idea of a single computer scanning the nonce space with one or multiple threads.",
+  "source": {
+   "label": "Sergio Demián Lerner, “The Patoshi Mining Machine”, 2020",
+   "url": "https://bitslog.com/2020/08/22/the-patoshi-mining-machine/"
+  },
+  "supports": "One well-equipped developer with optimised mining code.",
+  "contradicts": "Theories that need a large server farm. Not settled.",
+  "suspects": {
+   "supports": [],
+   "against": []
+  }
+ },
+ {
+  "id": "b-money",
+  "category": "timeline",
+  "title": "Satoshi asked Wei Dai how to cite him",
+  "date": "2008-08-22",
+  "summary": "Weeks before the white paper went public, Satoshi wrote that Adam Back had pointed him to Dai’s b-money page.",
+  "quoteKind": "quote",
+  "quote": "Adam Back (hashcash.org) noticed the similarities and pointed me to your site.",
+  "source": {
+   "label": "Satoshi and Wei Dai e-mails, published by Gwern Branwen",
+   "url": "https://gwern.net/doc/bitcoin/2008-nakamoto"
+  },
+  "supports": "Satoshi learned of b-money late, through Back.",
+  "contradicts": "Dai being Satoshi, unless the exchange was staged. The same is true for Back.",
+  "suspects": {
+   "supports": [],
+   "against": [
+    "dai"
+   ]
+  }
+ },
+ {
+  "id": "finney-race",
+  "category": "timeline",
+  "title": "An e-mail sent while Finney was in a race",
+  "date": "2009-04-18",
+  "summary": "Lopp lines up race timing and photos in Santa Barbara with a message Satoshi sent to developer Mike Hearn during the same hour.",
+  "quoteKind": "quote",
+  "quote": "Satoshi sent the email to Mike at 9:16 AM Pacific time - 2 minutes before Hal crossed the finish line.",
+  "source": {
+   "label": "Jameson Lopp, “Hal Finney Was Not Satoshi Nakamoto”, 2023",
+   "url": "https://blog.lopp.net/hal-finney-was-not-satoshi-nakamoto/"
+  },
+  "supports": "Finney and Satoshi being different people.",
+  "contradicts": "Finney as the only person behind Satoshi. It cannot rule out a scheduled message or a team.",
+  "suspects": {
+   "supports": [],
+   "against": [
+    "finney"
+   ]
+  }
+ },
+ {
+  "id": "farewell",
+  "category": "timeline",
+  "title": "“I’ve moved on to other things”",
+  "date": "2011-04-23",
+  "summary": "One of the last known private messages, sent to Mike Hearn, who later published the thread.",
+  "quoteKind": "quote",
+  "quote": "I've moved on to other things.  It's in good hands with Gavin and everyone.",
+  "source": {
+   "label": "Mike Hearn’s e-mail archive",
+   "url": "https://plan99.net/~mike/satoshi-emails/thread5.html"
+  },
+  "supports": "A planned exit with the project handed to Gavin Andresen.",
+  "contradicts": "Nothing about identity by itself.",
+  "suspects": {
+   "supports": [],
+   "against": []
+  }
+ },
+ {
+  "id": "not-dorian",
+  "category": "timeline",
+  "title": "“I am not Dorian Nakamoto.”",
+  "date": "2014-03-07",
+  "summary": "A day after Newsweek named Dorian Nakamoto, the old P2P Foundation account posted one line. Its authenticity has been questioned, so it is left out of the clock.",
+  "quoteKind": "quote",
+  "quote": "I am not Dorian Nakamoto.",
+  "source": {
+   "label": "Satoshi Nakamoto, Wikipedia (the original forum page no longer loads it reliably)",
+   "url": "https://en.wikipedia.org/wiki/Satoshi_Nakamoto"
+  },
+  "supports": "If genuine, Satoshi was alive in March 2014.",
+  "contradicts": "If genuine, it rules out Sassaman, who died in 2011. That “if” is doing a lot of work.",
+  "suspects": {
+   "supports": [],
+   "against": [
+    "sassaman"
+   ]
+  }
+ }
+]

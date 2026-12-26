@@ -1,0 +1,321 @@
+[
+ {
+  "id": "domain",
+  "date": "2008-08",
+  "type": "message",
+  "title": "bitcoin.org is acquired",
+  "text": "Satoshi acquires the domain that will host the paper and software.",
+  "source": {
+   "label": "COPA v Wright [2024] EWHC 1198 (Ch), National Archives",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198"
+  }
+ },
+ {
+  "id": "back-mail",
+  "date": "2008-08-20",
+  "type": "message",
+  "title": "First known e-mail: to Adam Back",
+  "text": "Satoshi sends a draft and asks him to check the Hashcash reference.",
+  "source": {
+   "label": "COPA v Wright [2024] EWHC 1198 (Ch), National Archives",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198"
+  }
+ },
+ {
+  "id": "dai-mail",
+  "date": "2008-08-22",
+  "type": "message",
+  "title": "E-mail to Wei Dai",
+  "text": "Satoshi asks how to cite b-money.",
+  "source": {
+   "label": "Satoshi and Wei Dai e-mails, published by Gwern Branwen",
+   "url": "https://gwern.net/doc/bitcoin/2008-nakamoto"
+  }
+ },
+ {
+  "id": "sourceforge",
+  "date": "2008-10-05",
+  "type": "release",
+  "title": "Project registered on SourceForge",
+  "text": "An account is opened and the Bitcoin project created.",
+  "source": {
+   "label": "COPA v Wright [2024] EWHC 1198 (Ch), National Archives",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198"
+  }
+ },
+ {
+  "id": "whitepaper",
+  "date": "2008-10-31",
+  "type": "release",
+  "title": "The white paper is announced",
+  "text": "“Bitcoin P2P e-cash paper” goes to the Cryptography mailing list.",
+  "source": {
+   "label": "Original message",
+   "url": "https://www.metzdowd.com/pipermail/cryptography/2008-October/014810.html"
+  }
+ },
+ {
+  "id": "genesis",
+  "date": "2009-01-03",
+  "type": "release",
+  "title": "Genesis block",
+  "text": "The first block is created (3 or 4 January, depending on timezone), carrying a headline from The Times.",
+  "source": {
+   "label": "COPA v Wright [2024] EWHC 1198 (Ch), National Archives",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198"
+  }
+ },
+ {
+  "id": "v01",
+  "date": "2009-01-08",
+  "type": "release",
+  "title": "Bitcoin 0.1 is released",
+  "text": "The program and source are published.",
+  "source": {
+   "label": "COPA v Wright [2024] EWHC 1198 (Ch), National Archives",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198"
+  }
+ },
+ {
+  "id": "block1",
+  "date": "2009-01-09",
+  "type": "release",
+  "title": "Block 1 is mined",
+  "text": "The chain starts moving.",
+  "source": {
+   "label": "COPA v Wright [2024] EWHC 1198 (Ch), National Archives",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198"
+  }
+ },
+ {
+  "id": "first-tx",
+  "date": "2009-01-12",
+  "type": "message",
+  "title": "10 BTC to Hal Finney",
+  "text": "The first transaction, recorded in block 170.",
+  "source": {
+   "label": "COPA v Wright [2024] EWHC 1198 (Ch), National Archives",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198"
+  }
+ },
+ {
+  "id": "p2pf",
+  "date": "2009-02-11",
+  "type": "message",
+  "title": "Announcement at the P2P Foundation",
+  "text": "Satoshi introduces Bitcoin to a peer-to-peer research community.",
+  "source": {
+   "label": "P2P Foundation thread (archived)",
+   "url": "https://web.archive.org/web/20140308001444/http://p2pfoundation.ning.com/forum/topics/bitcoin-open-source"
+  }
+ },
+ {
+  "id": "race",
+  "date": "2009-04-18",
+  "type": "message",
+  "title": "The race-day e-mail",
+  "text": "A message to Mike Hearn is sent while Hal Finney is running in Santa Barbara.",
+  "source": {
+   "label": "Jameson Lopp, “Hal Finney Was Not Satoshi Nakamoto”, 2023",
+   "url": "https://blog.lopp.net/hal-finney-was-not-satoshi-nakamoto/"
+  }
+ },
+ {
+  "id": "first-bt",
+  "date": "2009-11-22",
+  "type": "message",
+  "title": "First post on the Bitcoin forum",
+  "text": "The earliest forum post in the data set.",
+  "source": {
+   "label": "Original message",
+   "url": "https://bitcointalk.org/index.php?topic=5.msg28#msg28"
+  }
+ },
+ {
+  "id": "bloody",
+  "date": "2010-07-05",
+  "type": "message",
+  "title": "“Bloody hard”",
+  "text": "The most quoted Britishism.",
+  "source": {
+   "label": "Original message",
+   "url": "https://bitcointalk.org/index.php?topic=234.msg1976#msg1976"
+  }
+ },
+ {
+  "id": "last-post",
+  "date": "2010-12-12",
+  "type": "message",
+  "title": "Last forum post",
+  "text": "Satoshi’s final post on Bitcointalk.",
+  "source": {
+   "label": "Original message",
+   "url": "https://bitcointalk.org/index.php?topic=2228.msg29479#msg29479"
+  }
+ },
+ {
+  "id": "last-list",
+  "date": "2010-12-13",
+  "type": "release",
+  "title": "Last public message: version 0.3.19",
+  "text": "A release note to the bitcoin-list mailing list.",
+  "source": {
+   "label": "Original message",
+   "url": "https://sourceforge.net/p/bitcoin/mailman/message/26744510/"
+  }
+ },
+ {
+  "id": "farewell",
+  "date": "2011-04-23",
+  "type": "message",
+  "title": "“I’ve moved on to other things”",
+  "text": "Written to Mike Hearn.",
+  "source": {
+   "label": "Mike Hearn’s e-mail archive",
+   "url": "https://plan99.net/~mike/satoshi-emails/thread5.html"
+  }
+ },
+ {
+  "id": "alert-key",
+  "date": "2011-04-26",
+  "type": "message",
+  "title": "Final known e-mail",
+  "text": "Satoshi passes the alert key to Gavin Andresen and asks him to stop describing a mysterious figure.",
+  "source": {
+   "label": "Gavin Andresen’s copy, mirrored in nakamoto-archive",
+   "url": "https://github.com/lugaxker/nakamoto-archive/blob/main/src/email-to-gavin-andresen.txt"
+  }
+ },
+ {
+  "id": "sassaman-death",
+  "date": "2011-07-03",
+  "type": "media",
+  "title": "Len Sassaman dies",
+  "text": "He was 31 and working in Leuven.",
+  "source": {
+   "label": "Len Sassaman, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Len_Sassaman"
+  }
+ },
+ {
+  "id": "patoshi",
+  "date": "2013-04-17",
+  "type": "research",
+  "title": "The Patoshi pattern is published",
+  "text": "Sergio Demián Lerner shows that one early miner stands out.",
+  "source": {
+   "label": "Bitslog",
+   "url": "https://bitslog.com/2013/04/17/the-well-deserved-fortune-of-satoshi-nakamoto/"
+  }
+ },
+ {
+  "id": "lsb",
+  "date": "2013-09-03",
+  "type": "research",
+  "title": "A second mining fingerprint",
+  "text": "The nonce byte pattern.",
+  "source": {
+   "label": "Bitslog",
+   "url": "https://bitslog.com/2013/09/03/new-mystery-about-satoshi/"
+  }
+ },
+ {
+  "id": "newsweek",
+  "date": "2014-03-06",
+  "type": "media",
+  "title": "Newsweek names Dorian Nakamoto",
+  "text": "He denied it the same day.",
+  "source": {
+   "label": "Newsweek",
+   "url": "https://www.newsweek.com/2014/03/14/face-behind-bitcoin-247957.html"
+  }
+ },
+ {
+  "id": "not-dorian",
+  "date": "2014-03-07",
+  "type": "message",
+  "title": "“I am not Dorian Nakamoto.”",
+  "text": "Posted by the old P2P Foundation account; authenticity disputed.",
+  "source": {
+   "label": "Satoshi Nakamoto, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Satoshi_Nakamoto"
+  }
+ },
+ {
+  "id": "aston",
+  "date": "2014-04-16",
+  "type": "research",
+  "title": "Aston study points to Szabo",
+  "text": "Forensic linguistics students compare the white paper with a list of possible authors.",
+  "source": {
+   "label": "Aston University (archived)",
+   "url": "https://web.archive.org/web/20160220020116/http://www.aston.ac.uk/news/releases/2014/april/researchers-uncover-likely-author-of-original-bitcoin-paper"
+  }
+ },
+ {
+  "id": "finney-death",
+  "date": "2014-08-28",
+  "type": "media",
+  "title": "Hal Finney dies",
+  "text": "After living with ALS since 2009.",
+  "source": {
+   "label": "Hal Finney, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hal_Finney_(computer_scientist)"
+  }
+ },
+ {
+  "id": "copa-ruling",
+  "date": "2024-03-14",
+  "type": "court",
+  "title": "Court announces: Wright is not Satoshi",
+  "text": "Declarations are made at the end of closing submissions.",
+  "source": {
+   "label": "COPA v Wright [2024] EWHC 1198 (Ch), National Archives",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198"
+  }
+ },
+ {
+  "id": "copa-judgment",
+  "date": "2024-05-20",
+  "type": "court",
+  "title": "Written judgment in COPA v Wright",
+  "text": "[2024] EWHC 1198 (Ch).",
+  "source": {
+   "label": "COPA v Wright [2024] EWHC 1198 (Ch), National Archives",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198"
+  }
+ },
+ {
+  "id": "hbo",
+  "date": "2024-10-08",
+  "type": "media",
+  "title": "HBO’s “Money Electric”",
+  "text": "The film suggests Peter Todd; he denies it.",
+  "source": {
+   "label": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/hbo-documentary-peter-todd-satoshi-nakamoto"
+  }
+ },
+ {
+  "id": "nyt",
+  "date": "2026-04-08",
+  "type": "media",
+  "title": "New York Times points to Adam Back",
+  "text": "He denies it the same day.",
+  "source": {
+   "label": "John Carreyrou and Dylan Freedman, New York Times, 8 April 2026 (syndicated copy)",
+   "url": "https://triblive.com/news/world/my-quest-to-solve-bitcoins-great-mystery/"
+  }
+ },
+ {
+  "id": "finding",
+  "date": "2026-04-22",
+  "type": "media",
+  "title": "“Finding Satoshi”",
+  "text": "A documentary argues for Finney and Sassaman as a pair.",
+  "source": {
+   "label": "Decrypt",
+   "url": "https://decrypt.co/365075/finding-satoshi-makes-the-case-for-hal-finney-len-sassaman-as-bitcoin-co-creators"
+  }
+ }
+]

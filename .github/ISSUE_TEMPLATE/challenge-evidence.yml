@@ -1,0 +1,30 @@
+name: Challenge evidence
+description: Show that a card is wrong, weak or missing context
+title: "Challenge: "
+labels: ["challenge"]
+body:
+  - type: input
+    id: clue
+    attributes:
+      label: Which card?
+      description: The clue id or its title
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What is wrong with it?
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: Exact quote or code
+    validations:
+      required: false
+  - type: input
+    id: source
+    attributes:
+      label: Source for your point (https)
+    validations:
+      required: true
